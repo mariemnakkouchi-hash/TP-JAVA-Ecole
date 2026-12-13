@@ -21,4 +21,4 @@ d'un établissement scolaire.
 - Polymorphisme
 
 ## Outil
-Eclipse IDE - JDK 17
+Eclipse IDE 
